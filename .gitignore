@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+__pycache__/
+*.webm
+*.wav
+*.mp4
+*.task
+.env
+temp_sessions/
+ai_interview_sessions/
+dist/
+build/
+*.pyc

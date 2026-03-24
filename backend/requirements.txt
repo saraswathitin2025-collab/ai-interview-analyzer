@@ -1,0 +1,19 @@
+# Core backend. Optional FER (TensorFlow) for CNN emotions: see requirements-fer.txt
+#
+# FastAPI stack
+fastapi>=0.109.0,<1.0.0
+uvicorn[standard]>=0.27.0,<1.0.0
+python-multipart>=0.0.6,<1.0.0
+pydantic>=2.5.0,<3.0.0
+pydantic-settings>=2.1.0,<3.0.0
+
+# Vision
+opencv-python-headless>=4.8.0,<5.0.0
+mediapipe>=0.10.9,<0.11.0
+numpy>=1.24.0,<3.0.0
+
+# Speech (Whisper family — CTranslate2)
+faster-whisper>=1.0.0,<2.0.0
+
+# Optional audio extraction from muxed browser files (bundled ffmpeg via imageio)
+moviepy>=1.0.3,<2.0.0
